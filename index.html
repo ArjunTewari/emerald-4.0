@@ -81,7 +81,7 @@ section{padding:100px 0}.tabs{display:flex;gap:26px;margin:44px 0 24px;overflow:
 </style></head><body><main><div id="top" class="dark"><header><nav class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#487cff" d="M20 0Q21 19 40 20Q21 21 20 40Q19 21 0 20Q19 19 20 0"/></svg>Starline</a><div class="links" id="links"><a href="#work">Our work</a><a href="#services">Services</a><a href="#why">About</a><a href="#blog">Insights</a></div><a class="pill" href="#contact">Let’s talk</a><button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button></nav>
 <div class="hero wrap"><div class="eyebrow">Starline Technologies</div><h1>Intelligence.<br><span>Built around you.</span></h1><p>We build and manage custom AI systems for Indian businesses, from the first customer enquiry to the final invoice.</p><div class="actions"><a href="#contact" class="pill">Book a consultation</a><a href="#work">Explore our work</a></div>
 <div class="opening">
-<video muted playsinline loop preload="metadata" poster="/starline-hero.png" src="/starline-hero.mp4" aria-label="Starline portfolio showreel"></video>
+<video muted playsinline preload="metadata" poster="/starline-hero.png" src="/starline-hero.mp4" aria-label="Starline portfolio showreel"></video>
 <div><button type="button" aria-label="Play showreel"><svg viewBox="0 0 20 20"><path d="M5 3v14l12-7z"/></svg></button>
 <button type="button" aria-label="Expand showreel"><svg viewBox="0 0 20 20"><path d="M2 8V2h6v2H4v4zm10-6h6v6h-2V4h-4zM2 12h2v4h4v2H2zm14 0h2v6h-6v-2h4z"/></svg></button></div>
 </div></div>
@@ -128,7 +128,7 @@ const viewer=$('.viewer'),player=$('.viewer video'),less=matchMedia('(prefers-re
 const portfolios={"founder-voice":[["/assets/images/founders-voice-01-poster.jpg","/assets/videos/founders-voice-01.mp4","Founder’s Voice reel 1"],["/assets/images/founders-voice-02-poster.jpg","/assets/videos/founders-voice-02.mp4","Founder’s Voice reel 2"],["voice-3.jpg","voice-3.mp4","Founder’s Voice reel 3"],["voice-4.jpg","voice-4.mp4","Founder’s Voice reel 4"],["voice-5.jpg","voice-5.mp4","Founder’s Voice reel 5"]],"video":[["work-3.jpg","work-3.mp4","Rocket launch"],["work-1.jpg","work-1.mp4","Fortuner edit"],["work-2.jpg","work-2.mp4","Documentary"],["work-0.jpg","work-0.mp4","Fortuner Chrome"]],"software":[["aq-tour.jpg","aq-tour.mp4","AQ Intelligence dashboard, Trends and Media Pulse report"],["stuph.jpg","stuph-scroll.mp4","STUPH Studio homepage"],["dattaansha.jpg","dattaansha-scroll.mp4","Dattaansha Kendram homepage"]],"automation":[["threadform-tour.jpg","threadform-tour.mp4","Threadform Operations walkthrough"],["ledger-tour.jpg","ledger-tour.mp4","Trade Ledger walkthrough"],["artwork-tour.jpg","artwork-tour.mp4","Artwork QA walkthrough"],["maestro-tour.jpg","maestro-tour.mp4","Maestro walkthrough"]]};
 $('.viewer button').onclick=()=>viewer.close();
 viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
-viewer.onclose=()=>{player.pause();player.removeAttribute('src');player.load()};
+viewer.onclose=()=>{player.pause();player.loop=true;player.removeAttribute('src');player.load()};
 for(const reel of all('.services .reel, #founder-voice')){
 const stage=reel.querySelector('.stage'),motion=reel.querySelector('.motion'),dots=reel.querySelectorAll('.dot');
 const founder=reel.id==="founder-voice";
@@ -207,18 +207,23 @@ all('.toggle button').forEach((b,i)=>b.onclick=()=>{after=i;show()});show();
 const film=$('.opening video'),toggleFilm=$('.opening button');
 let filmOnScreen=false,filmEnabled=!less.matches;
 function syncFilm(){
- if(filmEnabled&&filmOnScreen&&!document.hidden&&!viewer.open)film.play().catch(()=>{});
+ if(!film.ended&&filmEnabled&&filmOnScreen&&!document.hidden&&!viewer.open)film.play().catch(()=>{});
  else film.pause();
 }
 function filmIcon(){
- toggleFilm.setAttribute('aria-label',film.paused?'Play showreel':'Pause showreel');
+ toggleFilm.setAttribute('aria-label',film.ended?'Replay showreel':film.paused?'Play showreel':'Pause showreel');
  toggleFilm.querySelector('path').setAttribute('d',film.paused?'M5 3v14l12-7z':'M4 3h4v14H4zm8 0h4v14h-4z');
 }
 film.muted=true;
 film.onplay=film.onpause=filmIcon;
-toggleFilm.onclick=()=>{filmEnabled=film.paused;syncFilm()};
+film.onended=()=>{filmEnabled=false;filmIcon()};
+toggleFilm.onclick=()=>{
+ filmEnabled=film.paused;
+ if(film.ended)film.currentTime=0;
+ syncFilm();
+};
 $('.opening button:last-child').onclick=()=>{
- viewer.classList.add('wide');player.src=film.src;player.muted=true;
+ player.loop=false;viewer.classList.add('wide');player.src=film.src;player.muted=true;
  player.setAttribute('aria-label','Starline portfolio showreel');
  viewer.showModal();player.play().catch(()=>{});
 };
