@@ -52,23 +52,14 @@ section{padding:100px 0}.tabs{display:flex;gap:26px;margin:44px 0 24px;overflow:
  .reel-copy h3 span{display:block}
  .reel-copy p{margin:22px 0 0;width:76%;max-width:39ch;font-size:clamp(16px,1.32vw,20px)}
 }
-@media(prefers-reduced-motion:reduce){.clip,.controls .dot:after{transition:none}}.services .development{grid-column:1/-1;display:grid;grid-template-columns:56% 39%;gap:5%;align-items:center;padding:clamp(42px,6vw,94px) 0 30px}
-.development h3{font-size:clamp(36px,5.2vw,78px);line-height:1.04;letter-spacing:-.063em}
-.development p{font-size:clamp(16px,1.32vw,20px);max-width:38ch}
-.sites{min-width:0}.browserpane{border-radius:16px;border:1px solid #e3e7f0;box-shadow:0 15px 44px #14295a15;overflow:hidden;touch-action:pan-y;background:#fff}
-.domain{display:flex;align-items:center;justify-content:center;position:relative;background:#f5f7fb;height:36px;color:#465269;font-size:12px}
-.domain:before{content:"";position:absolute;left:14px;width:7px;height:7px;border-radius:50%;background:#c3cad6;box-shadow:12px 0 #c3cad6,24px 0 #c3cad6}
-.sites-track{position:relative;aspect-ratio:1.68;isolation:isolate;touch-action:pan-y;perspective:1100px}
-.sites-track .browserpane{position:absolute;top:50%;left:50%;width:83%;will-change:transform;box-shadow:0 12px 30px #1224481f}
-.sites-track video{display:block;flex:0 0 100%;width:100%;min-width:0;aspect-ratio:8/5}
-.site-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
-.site-controls button{padding:9px 0;font-size:14px;color:#525e73;border-bottom:2px solid transparent}
-.site-controls [aria-pressed=true]{color:#245fff;border-color:#245fff}
-.site-controls .site-play{width:40px;height:40px;border:0;border-radius:50%;background:#f0f4ff;color:#174fde}
-@media(max-width:740px){.services .development{grid-template-columns:100%;gap:24px;text-align:center}.development h3{font-size:29px}.development p{margin:14px auto 0}.site-controls{gap:10px}.site-controls button{font-size:13px}.browserpane{border-radius:10px}.domain{height:27px;font-size:10px}}
-@media(prefers-reduced-motion:reduce){.sites-track{transition:none}}@media(max-width:410px){.site-controls{gap:7px}.site-controls button{font-size:11px}}.browserpane{cursor:zoom-in}.viewer video[src$="aq-tour.mp4"],.viewer video[src$="-scroll.mp4"]{width:min(92vw,135dvh);height:auto}#automation .sites-track video{aspect-ratio:16/9}#automation .sites-track{aspect-ratio:1.85}#automation{scroll-margin-top:75px}#automation .site-controls{gap:clamp(8px,1.1vw,16px);flex-wrap:wrap}#automation .site-controls button{font-size:clamp(11px,1vw,14px);white-space:nowrap}.viewer video[src$="-tour.mp4"]:not([src$="aq-tour.mp4"]){width:min(92vw,149dvh);height:auto}
-@media(min-width:741px){.services #automation{grid-template-columns:39% 56%}#automation .sites{grid-column:2;grid-row:1}#automation>div:last-child{grid-column:1;grid-row:1}}
-@media(max-width:450px){#automation .site-controls{gap:6px}#automation .site-controls button{font-size:clamp(9px,2.72vw,12px)}#automation .site-play{width:30px;height:34px}}
+@media(prefers-reduced-motion:reduce){.clip,.controls .dot:after{transition:none}}
+.app-reel{scroll-margin-top:78px}
+.app-reel .stage{aspect-ratio:1.7}
+.app-reel .clip{width:55%;aspect-ratio:8/5;border-radius:4%/6.4%;background:white;box-shadow:0 10px 24px -8px #17243b40,0 0 0 1px #15244214}
+#automation .clip{aspect-ratio:16/9;border-radius:4%/7.1%}
+.app-reel .clip video{object-fit:contain}
+.viewer.wide video{width:min(92vw,135dvh);height:auto}
+@media(min-width:741px){.app-reel .window{padding-block:clamp(10px,2vw,36px)}}
 </style></head><body><main><div id="top" class="dark"><header><nav class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#487cff" d="M20 0Q21 19 40 20Q21 21 20 40Q19 21 0 20Q19 19 20 0"/></svg>Starline</a><div class="links" id="links"><a href="#work">Our work</a><a href="#services">Services</a><a href="#why">About</a><a href="#blog">Insights</a></div><a class="pill" href="#contact">Let’s talk</a><button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button></nav>
 <div class="hero wrap"><canvas width="900" height="900" aria-hidden="true"></canvas><div class="eyebrow">Starline Technologies</div><h1>Intelligence.<br><span>Built around you.</span></h1><p>We build and manage custom AI systems for Indian businesses, from the first customer enquiry to the final invoice.</p><div class="actions"><a href="#contact" class="pill">Book a consultation</a><a href="#work">Explore our work</a></div></div>
 <div class="strip wrap"><span>AI agents</span><span>Workflow automation</span><span>Business intelligence</span><span>Custom software</span></div></header></div>
@@ -76,7 +67,7 @@ section{padding:100px 0}.tabs{display:flex;gap:26px;margin:44px 0 24px;overflow:
 <div class="tabs"><button aria-pressed="true">Maestro</button><button aria-pressed="false">Threadform</button><button aria-pressed="false">Media intelligence</button></div>
 <div class="feature"><div><h3 id="product"></h3><p id="story"></p><div class="toggle"><button aria-pressed="false">Before</button><button aria-pressed="true">With Starline</button></div></div><div class="screen" aria-live="polite"></div></div></section>
 <section class="dark" id="results"><div class="wrap"><div class="eyebrow">Client results</div><h2>What teams gained.</h2><div class="four"><div><small>Textile exports · Mumbai</small><strong>20 hrs</strong><p>saved every week on inventory, orders and shipments.</p></div><div><small>Media · New Delhi</small><strong>1,800+</strong><p>articles tracked daily for a morning briefing.</p></div><div><small>Retail · Delhi NCR</small><strong>6 stores</strong><p>in one dashboard for sales and stock levels.</p></div><div><small>Professional services · Delhi</small><strong>2×</strong><p>lead conversions with WhatsApp follow-ups.</p></div></div></div></section>
-<section id="services" class="wrap"><div class="eyebrow">Services</div><h2>What we build.</h2><p style="margin-top:20px;max-width:65ch">From creative content to intelligent software and smart factories.</p><div class="services"><article class="reel"><div class="showcase" role="region" aria-label="Video portfolio"><div class="window"><div class="stage"></div><div class="controls"><button class="dot" aria-label="Show video 1"></button><button class="dot" aria-label="Show video 2"></button><button class="dot" aria-label="Show video 3"></button><button class="dot" aria-label="Show video 4"></button><button class="motion" aria-label="Pause carousel">Ⅱ</button></div></div></div><dialog class="viewer" aria-label="Portfolio video"><video playsinline muted controls loop></video><button aria-label="Close video">×</button></dialog><div class="reel-copy"><h3>Content &amp; <span>Video Production</span></h3><p>UGC, advertising, AI filmmaking, cinematic video editing, motion graphics and product photography.</p></div></article><article class="development" id="software"><div class="sites" role="region" aria-label="Website portfolio"><div class="sites-track"><div class="browserpane"><div class="domain">AQ Intelligence</div><video muted loop playsinline preload="none" poster="aq-tour.jpg" src="aq-tour.mp4" aria-label="AQ Intelligence dashboard, Trends and Media Pulse report"></video></div><div class="browserpane"><div class="domain">www.stuph.co</div><video muted loop playsinline preload="none" poster="stuph.jpg" src="stuph-scroll.mp4" aria-label="STUPH Studio homepage"></video></div><div class="browserpane"><div class="domain">dattaanshakendram.com</div><video muted loop playsinline preload="none" poster="dattaansha.jpg" src="dattaansha-scroll.mp4" aria-label="Dattaansha Kendram homepage"></video></div></div><div class="site-controls"><button aria-pressed="true">AQ Intelligence</button><button aria-pressed="false">STUPH</button><button aria-pressed="false">Dattaansha</button><button class="site-play" aria-label="Pause website tour">Ⅱ</button></div></div><div><h3>AI &amp; Software Development</h3><p>Websites, web applications, mobile apps, SaaS products and custom business software.</p></div></article><article class="development" id="automation"><div class="sites" role="region" aria-label="Business automation portfolio"><div class="sites-track"><div class="browserpane"><div class="domain">Threadform Operations</div><video muted loop playsinline preload="none" poster="threadform-tour.jpg" src="threadform-tour.mp4" aria-label="Threadform Operations walkthrough"></video></div><div class="browserpane"><div class="domain">Trade Ledger</div><video muted loop playsinline preload="none" poster="ledger-tour.jpg" src="ledger-tour.mp4" aria-label="Trade Ledger walkthrough"></video></div><div class="browserpane"><div class="domain">Artwork QA</div><video muted loop playsinline preload="none" poster="artwork-tour.jpg" src="artwork-tour.mp4" aria-label="Artwork QA walkthrough"></video></div><div class="browserpane"><div class="domain">Maestro</div><video muted loop playsinline preload="none" poster="maestro-tour.jpg" src="maestro-tour.mp4" aria-label="Maestro walkthrough"></video></div></div><div class="site-controls"><button aria-pressed="true">Threadform</button><button aria-pressed="false">Trade Ledger</button><button aria-pressed="false">Artwork QA</button><button aria-pressed="false">Maestro</button><button class="site-play" aria-label="Pause automation tour">Ⅱ</button></div></div><div><h3>AI &amp; Business Automation</h3><p>AI agents, automated accounting, sales automation, intelligent reporting and business workflows.</p></div></article><article><h3>IoT &amp; Industrial Automation</h3><p>Smart factories, connected machines, computer vision, real-time production tracking and predictive maintenance.</p></article></div><div style="margin-top:56px;padding:clamp(24px,4vw,48px);background:#f2f5fb;border-radius:24px"><h3>Have something else in mind?</h3><p style="margin:18px 0 24px;max-width:65ch">Technology shouldn't limit your imagination. Tell us what you want to achieve, and we'll explore how to make it happen.</p><a class="pill" href="#contact">Tell us your idea</a></div></section>
+<section id="services" class="wrap"><div class="eyebrow">Services</div><h2>What we build.</h2><p style="margin-top:20px;max-width:65ch">From creative content to intelligent software and smart factories.</p><div class="services"><article class="reel"><div class="showcase" role="region" aria-label="Video portfolio"><div class="window"><div class="stage"></div><div class="controls"><button class="dot" aria-label="Show video 1"></button><button class="dot" aria-label="Show video 2"></button><button class="dot" aria-label="Show video 3"></button><button class="dot" aria-label="Show video 4"></button><button class="motion" aria-label="Pause carousel">Ⅱ</button></div></div></div><dialog class="viewer" aria-label="Portfolio video"><video playsinline muted controls loop></video><button aria-label="Close video">×</button></dialog><div class="reel-copy"><h3>Content &amp; <span>Video Production</span></h3><p>UGC, advertising, AI filmmaking, cinematic video editing, motion graphics and product photography.</p></div></article><article class="reel app-reel" id="software"><div class="showcase" role="region" aria-label="Software portfolio"><div class="window"><div class="stage"></div><div class="controls"><button class="dot" aria-label="Show AQ Intelligence dashboard, Trends and Media Pulse report"></button><button class="dot" aria-label="Show STUPH Studio homepage"></button><button class="dot" aria-label="Show Dattaansha Kendram homepage"></button><button class="motion" aria-label="Pause carousel">Ⅱ</button></div></div></div><div class="reel-copy"><h3>AI &amp; Software <span>Development</span></h3><p>Websites, web applications, mobile apps, SaaS products and custom business software.</p></div></article><article class="reel app-reel" id="automation"><div class="showcase" role="region" aria-label="Business automation portfolio"><div class="window"><div class="stage"></div><div class="controls"><button class="dot" aria-label="Show Threadform Operations walkthrough"></button><button class="dot" aria-label="Show Trade Ledger walkthrough"></button><button class="dot" aria-label="Show Artwork QA walkthrough"></button><button class="dot" aria-label="Show Maestro walkthrough"></button><button class="motion" aria-label="Pause carousel">Ⅱ</button></div></div></div><div class="reel-copy"><h3>AI &amp; Business <span>Automation</span></h3><p>AI agents, automated accounting, sales automation, intelligent reporting and business workflows.</p></div></article><article><h3>IoT &amp; Industrial Automation</h3><p>Smart factories, connected machines, computer vision, real-time production tracking and predictive maintenance.</p></article></div><div style="margin-top:56px;padding:clamp(24px,4vw,48px);background:#f2f5fb;border-radius:24px"><h3>Have something else in mind?</h3><p style="margin:18px 0 24px;max-width:65ch">Technology shouldn't limit your imagination. Tell us what you want to achieve, and we'll explore how to make it happen.</p><a class="pill" href="#contact">Tell us your idea</a></div></section>
 <section class="soft" id="why"><div class="wrap split" id="process"><div><div class="eyebrow">From the founder</div><h2>How we work.</h2><p>We start with a task that slows your team down. We map each handoff, build a working version and test it with the people who do the job. After launch, we manage the system as your business changes.</p><a class="pill" href="#contact">Talk to our team</a></div><div class="videos" id="founder-voice"><video
               controls
               
@@ -129,20 +120,27 @@ section{padding:100px 0}.tabs{display:flex;gap:26px;margin:44px 0 24px;overflow:
 $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#links').classList.toggle('open'));
 $('#links').onclick=()=>{if($('#links').classList.contains('open'))$('#menu').click()};
 all('.videos video').forEach(v=>v.onplay=()=>all('.videos video').forEach(w=>{if(w!==v)w.pause()}));
-const stage=$('.stage'),motion=$('.motion'),viewer=$('.viewer'),player=$('.viewer video'),less=matchMedia('(prefers-reduced-motion:reduce)');
+const viewer=$('.viewer'),player=$('.viewer video'),less=matchMedia('(prefers-reduced-motion:reduce)');
+const portfolios={"video":[["work-3.jpg","work-3.mp4","Rocket launch"],["work-1.jpg","work-1.mp4","Fortuner edit"],["work-2.jpg","work-2.mp4","Documentary"],["work-0.jpg","work-0.mp4","Fortuner Chrome"]],"software":[["aq-tour.jpg","aq-tour.mp4","AQ Intelligence dashboard, Trends and Media Pulse report"],["stuph.jpg","stuph-scroll.mp4","STUPH Studio homepage"],["dattaansha.jpg","dattaansha-scroll.mp4","Dattaansha Kendram homepage"]],"automation":[["threadform-tour.jpg","threadform-tour.mp4","Threadform Operations walkthrough"],["ledger-tour.jpg","ledger-tour.mp4","Trade Ledger walkthrough"],["artwork-tour.jpg","artwork-tour.mp4","Artwork QA walkthrough"],["maestro-tour.jpg","maestro-tour.mp4","Maestro walkthrough"]]};
+$('.viewer button').onclick=()=>viewer.close();
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+viewer.onclose=()=>{player.pause();player.removeAttribute('src');player.load()};
+for(const reel of all('.services .reel')){
+const stage=reel.querySelector('.stage'),motion=reel.querySelector('.motion'),dots=reel.querySelectorAll('.dot');
+const items=portfolios[reel.id||'video'],count=items.length,total=count*2;
 let index=0,stopped=less.matches,visible=false,timer,startX;
-const cards=Array.from({length:8},(_,i)=>{
- const num=[3,1,2,0][i%4],b=document.createElement('button'),v=document.createElement('video');
- b.className='clip';b.setAttribute('aria-label','View '+['Fortuner Chrome','Fortuner edit','Documentary','Rocket launch'][num]);
- v.muted=true;v.loop=true;v.playsInline=true;v.preload='none';v.poster='work-'+num+'.jpg';v.src='work-'+num+'.mp4';b.append(v);stage.append(b);
- b.onclick=()=>{if(dragged)return;player.src=v.src;viewer.showModal();sync();player.play().catch(()=>{})};
+const cards=Array.from({length:total},(_,i)=>{
+ const [poster,src,title]=items[i%count],b=document.createElement('button'),v=document.createElement('video');
+ b.className='clip';b.setAttribute('aria-label','View '+title);
+ v.muted=true;v.loop=true;v.playsInline=true;v.preload='none';v.poster=poster;v.src=src;b.append(v);stage.append(b);
+ b.onclick=()=>{if(dragged)return;viewer.classList.toggle('wide',!!reel.id);player.src=v.src;viewer.showModal();player.play().catch(()=>{})};
  return {b,v}
 });
 let lastTime,delta=0,playing=false,currentDot=-1;
 function paint(){
 
  cards.forEach((card,i)=>{
-  const {b,v}=card,slot=(i-index+12)%8-4,d=Math.abs(slot);
+  const {b,v}=card,slot=(i-index+total+count)%total-count,d=Math.abs(slot);
   const near=d<2.46;
   if(card.near!==near){card.near=near;b.hidden=!near}
   const run=near&&playing;
@@ -156,13 +154,13 @@ function paint(){
    b.style.zIndex=String(300-Math.round(100*d));
 
  });
- const dot=Math.round(index)%4;
- if(currentDot!==dot){currentDot=dot;all('.dot').forEach((b,i)=>b.setAttribute('aria-pressed',i===dot))}
+ const dot=Math.round(index)%count;
+ if(currentDot!==dot){currentDot=dot;dots.forEach((b,i)=>b.setAttribute('aria-pressed',i===dot))}
 }
 function tick(now){
  const dt=lastTime==null?0:Math.min(64,now-lastTime);lastTime=now;
  const jump=delta*(1-Math.exp(-dt/135));delta-=jump;
- index=(8+index+dt/3400+jump)%8;
+ index=(total+index+dt/3400+jump)%total;
  paint();timer=requestAnimationFrame(tick)
 }
 function sync(){
@@ -173,74 +171,19 @@ function sync(){
 }
 function move(n){
  const target=Math.round(index)+n;
- if(!playing){index=(target+8)%8;delta=0;paint()}else delta=target-index
+ if(!playing){index=(target+total)%total;delta=0;paint()}else delta=target-index
 }
-all('.dot').forEach((b,i)=>b.onclick=()=>move((i-Math.round(index)+9)%4-1));
+dots.forEach((b,i)=>b.onclick=()=>move((i-Math.round(index)+2*count+1)%count-1));
 motion.onclick=()=>{stopped=!stopped;sync()};
-$('.viewer button').onclick=()=>viewer.close();
-viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
-viewer.onclose=()=>{player.pause();player.removeAttribute('src');player.load();sync()};
 let dragged=false;
 stage.onpointerdown=e=>{dragged=false;startX=e.clientX;};
 stage.onpointerup=e=>{if(startX==null)return;const dx=e.clientX-startX;startX=null;dragged=Math.abs(dx)>32;if(dragged)move(dx<0?1:-1);else sync()};
 stage.onpointercancel=stage.onpointerleave=()=>{if(startX!=null){startX=null;sync()}};
-stage.onkeydown=e=>{dragged=false;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){move(e.key==='ArrowLeft'?-1:1);cards[Math.round(index)%8].b.focus({preventScroll:true})}};
-less.onchange=()=>{stopped=less.matches;sync()};
+stage.onkeydown=e=>{dragged=false;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){move(e.key==='ArrowLeft'?-1:1);cards[Math.round(index)%total].b.focus({preventScroll:true})}};
+less.addEventListener('change',()=>{stopped=less.matches;sync()});
+new MutationObserver(sync).observe(viewer,{attributes:true,attributeFilter:['open']});
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(stage);
 document.addEventListener('visibilitychange',sync);sync();
-for(const section of all('.development')){
-const automation=section.id==='automation',pane=section.querySelector('.sites-track'),tours=[...pane.querySelectorAll('video')],tabs=section.querySelectorAll('.site-controls [aria-pressed]'),play=section.querySelector('.site-play');
-let paused=less.matches,onscreen=false,x,phase=-.19,prev,raf,active=-1,slide=0,elapsed=0,from=0,transition=0;
-const arc=2*Math.PI/tours.length;
-function place(){
- tours.forEach((v,i)=>{
- const theta=phase-i*arc,depth=Math.cos(theta),side=Math.sin(theta),b=v.parentElement;
- b.style.zIndex=Math.round(100+depth*100);
- b.style.transform='translate(-50%,-50%) translateX('+(-side*33)+'%) rotateY('+(side*37)+'deg) scale('+(0.78+depth*.21)+')';
- b.style.opacity=.9+depth*.1;
- });
- const front=(Math.round(phase/arc)%tours.length+tours.length)%tours.length;
- if(active!==front){active=front;tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===active))}
-}
-function step(now){
- const dt=prev==null?0:Math.min(64,now-prev);prev=now;
- if(transition){
- transition=Math.max(0,transition-dt);
- const f=1-transition/1300;
- phase=from+(slide*arc-.19-from)*f*f*(3-2*f)
- }else{
- elapsed+=dt;
- const duration=automation?14000:slide%tours.length===0?23500:8200;
- phase=slide*arc-.19+.38*elapsed/duration;
- if(elapsed>=duration)choose(active+1)
- }
- place();raf=requestAnimationFrame(step)
-}
-function update(){
- cancelAnimationFrame(raf);prev=null;
- const run=onscreen&&!paused&&!document.hidden&&!viewer.open;
- play.textContent=paused?'▶':'Ⅱ';play.setAttribute('aria-label',(paused?'Play ':'Pause ')+(automation?'automation':'website')+' tour');
- for(const v of tours){if(run)v.play().catch(()=>{});else v.pause()}
- place();if(run)raf=requestAnimationFrame(step)
-}
-function choose(i){
- i=(i+tours.length)%tours.length;
- slide=i+tours.length*Math.round((phase-i*arc)/(2*Math.PI));
- from=phase;transition=paused?0:1300;elapsed=0;
- if(paused){phase=slide*arc-.19;place()}
- if(tours[i].readyState)tours[i].currentTime=paused?0:automation?12.7:i===0?22.2:0;
-}
-tabs.forEach((b,i)=>b.onclick=()=>choose(i));
-play.onclick=()=>{paused=!paused;update()};
-pane.tabIndex=0;pane.setAttribute("role","button");pane.setAttribute("aria-label","Expand current walkthrough");pane.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();player.src=tours[active].src;viewer.showModal();sync();player.play().catch(()=>{})}};
-pane.onpointerdown=e=>{x=e.clientX;pane.setPointerCapture(e.pointerId)};
-pane.onpointerup=e=>{if(x!=null&&Math.abs(e.clientX-x)>32)choose(active+(e.clientX<x?1:-1));else if(x!=null){player.src=tours[active].src;viewer.showModal();sync();player.play().catch(()=>{})}x=null};
-pane.onpointercancel=()=>{x=null};
-less.addEventListener('change',()=>{paused=less.matches;update()});
-document.addEventListener('visibilitychange',update);
-new MutationObserver(update).observe(viewer,{attributes:true,attributeFilter:['open']});
-new IntersectionObserver(([e])=>{onscreen=e.isIntersecting&&e.intersectionRatio>=.35;update()},{threshold:.35}).observe(pane);
-update()
 }
 const demos=[
 ['From brief to invoice','Project managers chase updates across chats, then check with accounts to see what’s been billed.','Maestro turns a client brief into assigned tasks and tracks each handoff through approval and invoicing.','Campaign launch',['Client brief','Creative review','Invoice'],['Voice note','Chase by email','Check with finance'],['Tasks assigned','Approved','Ready to send']],
