@@ -52,14 +52,27 @@ section{padding:100px 0}.tabs{display:flex;gap:26px;margin:44px 0 24px;overflow:
  .reel-copy h3 span{display:block}
  .reel-copy p{margin:22px 0 0;width:76%;max-width:39ch;font-size:clamp(16px,1.32vw,20px)}
 }
-@media(prefers-reduced-motion:reduce){.clip,.controls .dot:after{transition:none}}</style></head><body><main><div id="top" class="dark"><header><nav class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#487cff" d="M20 0Q21 19 40 20Q21 21 20 40Q19 21 0 20Q19 19 20 0"/></svg>Starline</a><div class="links" id="links"><a href="#work">Our work</a><a href="#services">Services</a><a href="#why">About</a><a href="#blog">Insights</a></div><a class="pill" href="#contact">Let’s talk</a><button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button></nav>
+@media(prefers-reduced-motion:reduce){.clip,.controls .dot:after{transition:none}}.services .development{grid-column:1/-1;display:grid;grid-template-columns:56% 39%;gap:5%;align-items:center;padding:clamp(42px,6vw,94px) 0 30px}
+.development h3{font-size:clamp(36px,5.2vw,78px);line-height:1.04;letter-spacing:-.063em}
+.development p{font-size:clamp(16px,1.32vw,20px);max-width:38ch}
+.sites{min-width:0}.browserpane{border-radius:16px;border:1px solid #e3e7f0;box-shadow:0 15px 44px #14295a15;overflow:hidden;touch-action:pan-y;background:#fff}
+.domain{display:flex;align-items:center;justify-content:center;position:relative;background:#f5f7fb;height:36px;color:#465269;font-size:12px}
+.domain:before{content:"";position:absolute;left:14px;width:7px;height:7px;border-radius:50%;background:#c3cad6;box-shadow:12px 0 #c3cad6,24px 0 #c3cad6}
+.sites-track{display:flex;transition:transform .7s cubic-bezier(.22,.7,.2,1)}
+.sites-track video{display:block;flex:0 0 100%;width:100%;min-width:0;aspect-ratio:8/5}
+.site-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
+.site-controls button{padding:9px 0;font-size:14px;color:#525e73;border-bottom:2px solid transparent}
+.site-controls [aria-pressed=true]{color:#245fff;border-color:#245fff}
+.site-controls .site-play{width:40px;height:40px;border:0;border-radius:50%;background:#f0f4ff;color:#174fde}
+@media(max-width:740px){.services .development{grid-template-columns:100%;gap:24px;text-align:center}.development h3{font-size:29px}.development p{margin:14px auto 0}.site-controls{gap:10px}.site-controls button{font-size:13px}.browserpane{border-radius:10px}.domain{height:27px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.sites-track{transition:none}}</style></head><body><main><div id="top" class="dark"><header><nav class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#487cff" d="M20 0Q21 19 40 20Q21 21 20 40Q19 21 0 20Q19 19 20 0"/></svg>Starline</a><div class="links" id="links"><a href="#work">Our work</a><a href="#services">Services</a><a href="#why">About</a><a href="#blog">Insights</a></div><a class="pill" href="#contact">Let’s talk</a><button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false">☰</button></nav>
 <div class="hero wrap"><canvas width="900" height="900" aria-hidden="true"></canvas><div class="eyebrow">Starline Technologies</div><h1>Intelligence.<br><span>Built around you.</span></h1><p>We build and manage custom AI systems for Indian businesses, from the first customer enquiry to the final invoice.</p><div class="actions"><a href="#contact" class="pill">Book a consultation</a><a href="#work">Explore our work</a></div></div>
 <div class="strip wrap"><span>AI agents</span><span>Workflow automation</span><span>Business intelligence</span><span>Custom software</span></div></header></div>
 <section class="wrap" id="work"><div class="eyebrow">Selected work</div><h2>See what changes.</h2>
 <div class="tabs"><button aria-pressed="true">Maestro</button><button aria-pressed="false">Threadform</button><button aria-pressed="false">Media intelligence</button></div>
 <div class="feature"><div><h3 id="product"></h3><p id="story"></p><div class="toggle"><button aria-pressed="false">Before</button><button aria-pressed="true">With Starline</button></div></div><div class="screen" aria-live="polite"></div></div></section>
 <section class="dark" id="results"><div class="wrap"><div class="eyebrow">Client results</div><h2>What teams gained.</h2><div class="four"><div><small>Textile exports · Mumbai</small><strong>20 hrs</strong><p>saved every week on inventory, orders and shipments.</p></div><div><small>Media · New Delhi</small><strong>1,800+</strong><p>articles tracked daily for a morning briefing.</p></div><div><small>Retail · Delhi NCR</small><strong>6 stores</strong><p>in one dashboard for sales and stock levels.</p></div><div><small>Professional services · Delhi</small><strong>2×</strong><p>lead conversions with WhatsApp follow-ups.</p></div></div></div></section>
-<section id="services" class="wrap"><div class="eyebrow">Services</div><h2>What we build.</h2><p style="margin-top:20px;max-width:65ch">From creative content to intelligent software and smart factories.</p><div class="services"><article class="reel"><div class="showcase" role="region" aria-label="Video portfolio"><div class="window"><div class="stage"></div><div class="controls"><button class="dot" aria-label="Show video 1"></button><button class="dot" aria-label="Show video 2"></button><button class="dot" aria-label="Show video 3"></button><button class="dot" aria-label="Show video 4"></button><button class="motion" aria-label="Pause carousel">Ⅱ</button></div></div></div><dialog class="viewer" aria-label="Portfolio video"><video playsinline muted controls loop></video><button aria-label="Close video">×</button></dialog><div class="reel-copy"><h3>Content &amp; <span>Video Production</span></h3><p>UGC, advertising, AI filmmaking, cinematic video editing, motion graphics and product photography.</p></div></article><article><h3>AI &amp; Software Development</h3><p>Websites, web applications, mobile apps, SaaS products and custom business software.</p></article><article><h3>AI &amp; Business Automation</h3><p>AI agents, automated accounting, sales automation, intelligent reporting and business workflows.</p></article><article><h3>IoT &amp; Industrial Automation</h3><p>Smart factories, connected machines, computer vision, real-time production tracking and predictive maintenance.</p></article></div><div style="margin-top:56px;padding:clamp(24px,4vw,48px);background:#f2f5fb;border-radius:24px"><h3>Have something else in mind?</h3><p style="margin:18px 0 24px;max-width:65ch">Technology shouldn't limit your imagination. Tell us what you want to achieve, and we'll explore how to make it happen.</p><a class="pill" href="#contact">Tell us your idea</a></div></section>
+<section id="services" class="wrap"><div class="eyebrow">Services</div><h2>What we build.</h2><p style="margin-top:20px;max-width:65ch">From creative content to intelligent software and smart factories.</p><div class="services"><article class="reel"><div class="showcase" role="region" aria-label="Video portfolio"><div class="window"><div class="stage"></div><div class="controls"><button class="dot" aria-label="Show video 1"></button><button class="dot" aria-label="Show video 2"></button><button class="dot" aria-label="Show video 3"></button><button class="dot" aria-label="Show video 4"></button><button class="motion" aria-label="Pause carousel">Ⅱ</button></div></div></div><dialog class="viewer" aria-label="Portfolio video"><video playsinline muted controls loop></video><button aria-label="Close video">×</button></dialog><div class="reel-copy"><h3>Content &amp; <span>Video Production</span></h3><p>UGC, advertising, AI filmmaking, cinematic video editing, motion graphics and product photography.</p></div></article><article class="development" id="software"><div class="sites" role="region" aria-label="Website portfolio"><div class="browserpane"><div class="domain">www.stuph.co</div><div class="sites-track"><video muted playsinline preload="none" poster="stuph.jpg" src="stuph-scroll.mp4" aria-label="STUPH Studio homepage"></video><video muted playsinline preload="none" poster="dattaansha.jpg" src="dattaansha-scroll.mp4" aria-label="Dattaansha Kendram homepage"></video></div></div><div class="site-controls"><button aria-pressed="true">STUPH Studio</button><button aria-pressed="false">Dattaansha Kendram</button><button class="site-play" aria-label="Pause website tour">Ⅱ</button></div></div><div><h3>AI &amp; Software Development</h3><p>Websites, web applications, mobile apps, SaaS products and custom business software.</p></div></article><article><h3>AI &amp; Business Automation</h3><p>AI agents, automated accounting, sales automation, intelligent reporting and business workflows.</p></article><article><h3>IoT &amp; Industrial Automation</h3><p>Smart factories, connected machines, computer vision, real-time production tracking and predictive maintenance.</p></article></div><div style="margin-top:56px;padding:clamp(24px,4vw,48px);background:#f2f5fb;border-radius:24px"><h3>Have something else in mind?</h3><p style="margin:18px 0 24px;max-width:65ch">Technology shouldn't limit your imagination. Tell us what you want to achieve, and we'll explore how to make it happen.</p><a class="pill" href="#contact">Tell us your idea</a></div></section>
 <section class="soft" id="why"><div class="wrap split" id="process"><div><div class="eyebrow">From the founder</div><h2>How we work.</h2><p>We start with a task that slows your team down. We map each handoff, build a working version and test it with the people who do the job. After launch, we manage the system as your business changes.</p><a class="pill" href="#contact">Talk to our team</a></div><div class="videos" id="founder-voice"><video
               controls
               
@@ -171,6 +184,32 @@ stage.onkeydown=e=>{dragged=false;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
 less.onchange=()=>{stopped=less.matches;sync()};
 new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(stage);
 document.addEventListener('visibilitychange',sync);sync();
+{
+const tours=[...all('.sites-track video')],tabs=all('.site-controls [aria-pressed]'),play=$('.site-play'),pane=$('.browserpane');
+let active=0,paused=less.matches,onscreen=false,x;
+function update(){
+ const v=tours[active],run=onscreen&&!paused&&!document.hidden&&!viewer.open;
+ play.textContent=paused?'▶':'Ⅱ';play.setAttribute('aria-label',paused?'Play website tour':'Pause website tour');
+ if(run)v.play().catch(e=>{if(e.name==='NotAllowedError'&&v===tours[active]){paused=true;update()}});else v.pause()
+}
+function choose(i){
+ tours[active].pause();active=i;tours[i].currentTime=0;
+ $('.sites-track').style.transform='translateX(-'+i*100+'%)';
+ $('.domain').textContent=i?'dattaanshakendram.com':'www.stuph.co';
+ tabs.forEach((b,j)=>{b.setAttribute('aria-pressed',i===j);tours[j].setAttribute('aria-hidden',i!==j)});
+ update()
+}
+tabs.forEach((b,i)=>{b.onclick=()=>choose(i);tours[i].onended=()=>{if(active===i)choose(1-i)}});
+play.onclick=()=>{paused=!paused;update()};
+pane.onpointerdown=e=>{x=e.clientX};
+pane.onpointerup=e=>{if(x!=null&&Math.abs(e.clientX-x)>32)choose(1-active);x=null};
+pane.onpointercancel=()=>{x=null};
+less.addEventListener('change',()=>{paused=less.matches;update()});
+document.addEventListener('visibilitychange',update);
+new MutationObserver(update).observe(viewer,{attributes:true,attributeFilter:['open']});
+new IntersectionObserver(([e])=>{onscreen=e.isIntersecting;update()},{threshold:.35}).observe(pane);
+choose(0)
+}
 const demos=[
 ['From brief to invoice','Project managers chase updates across chats, then check with accounts to see what’s been billed.','Maestro turns a client brief into assigned tasks and tracks each handoff through approval and invoicing.','Campaign launch',['Client brief','Creative review','Invoice'],['Voice note','Chase by email','Check with finance'],['Tasks assigned','Approved','Ready to send']],
 ['Artwork in layers','A designer starts with a flat print and cuts out each motif by hand before testing colour variations.','Threadform separates textile artwork into editable motif layers for designers to recolour and reuse.','Botanical print',['Original print','Floral motifs','Layered file'],['Flat image','Select by hand','Build manually'],['Imported','Separated','PSD ready']],
